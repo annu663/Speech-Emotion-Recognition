@@ -1,0 +1,4 @@
+transformers==4.40.0
+speechrecognition==3.10.0
+torch
+pyaudio
